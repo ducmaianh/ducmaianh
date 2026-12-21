@@ -2,7 +2,7 @@
 
 <h1 align="center">👋 Hi there, I'm Duc Mai Anh!</h1>
 
-<h3 align="center">Software Engineering Student at PTIT</h3>
+<h3 align="center">AI Engineering Student at PTIT</h3>
 
 <p align="center">
   Aspiring AI Engineer | Machine Learning & Deep Learning
